@@ -1,9 +1,6 @@
 # Отчёт по Лабораторной работе №13
 ## Управление секретами в Kubernetes: HashiCorp Vault, External Secrets Operator и Sealed Secrets
 
-**Выполнил:** Матвеев (Matvey11211)
-
----
 
 ### 1. Архитектура Vault: Unseal и перезапуск
 
