@@ -1,9 +1,0 @@
-vault-keys.txt
-vault-keys.json
-vault-token-secret.yaml
-eso-token.txt
-plain-secret.yaml
-*.key
-*.pem
-v0.28.1.tar.gz
-vault-helm-0.28.1/
